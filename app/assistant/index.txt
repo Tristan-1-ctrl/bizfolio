@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/bizfolio/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/bizfolio/_next/static/chunks/3lu4b26paqsvk.js"
+4:I[29722,["$2","$3"],"AppProviders"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+8:"/bizfolio/_next/static/chunks/39_le7-n05of0.js"
+9:"/bizfolio/_next/static/chunks/3supr9t_ggd-b.js"
+a:"/bizfolio/_next/static/chunks/457hw-q6aa_e9.js"
+b:"/bizfolio/_next/static/chunks/0kyg9i-w_lyn7.js"
+c:I[73254,["$2","$3","$8","$9","$a","$b"],"AppShell"]
+10:"/bizfolio/_next/static/chunks/2z_oytla-_91q.js"
+11:"/bizfolio/_next/static/chunks/0kyv5hb_exfsa.js"
+12:I[36281,["$2","$3","$8","$9","$a","$b","$10","$11"],"AssistantView"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1c:I[68027,["$2","$3"],"default",1]
+:HL["/bizfolio/_next/static/chunks/0nroujyk_pynt.css","style"]
+:HL["/bizfolio/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/bizfolio/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+e:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{}],[["$","script","script-0",{"src":"/bizfolio/_next/static/chunks/2z_oytla-_91q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/bizfolio/_next/static/chunks/0kyv5hb_exfsa.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":"assistant","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+7:[["children",{"s":"app","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/bizfolio/_next/static/chunks/39_le7-n05of0.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/bizfolio/_next/static/chunks/3supr9t_ggd-b.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/bizfolio/_next/static/chunks/457hw-q6aa_e9.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/bizfolio/_next/static/chunks/0kyg9i-w_lyn7.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","div",null,{"className":"motion-safe:animate-page-in","children":["$","$L6",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Qd"}]]
+0:{"P":null,"c":["","app","assistant",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/bizfolio/_next/static/chunks/0nroujyk_pynt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/bizfolio/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/bizfolio/_next/static/chunks/3lu4b26paqsvk.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"id","className":"_0bjUvq_variable hJlnFq_variable","children":["$","body",null,{"className":"bg-white font-sans text-ink antialiased","children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[["$","link","0",{"rel":"stylesheet","href":"/bizfolio/_next/static/chunks/0nroujyk_pynt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Y_YOnoAP3Pcr0eERVk-9a"}
+e:C
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#321477"}]]
+1d:I[27201,["$2","$3"],"IconMark"]
+15:null
+1b:[["$","meta","0",{"name":"description","content":"BizFolio membantu pelaku UMKM merancang, menjalankan, dan mengembangkan usaha dengan pengelolaan yang lebih terstruktur. Rancang • Jalankan • Kembangkan Usaha."}],["$","meta","1",{"name":"application-name","content":"BizFolio"}],["$","link","2",{"rel":"icon","href":"/bizfolio/icon.jpeg?icon.1klvlhwrw1xay.jpeg","sizes":"1254x1254","type":"image/jpeg"}],["$","$L1d","3",{}]]
